@@ -1,5 +1,7 @@
 # Screen And Sign Compatibility
 :blue_square: Not Tested :green_square: Working :yellow_square: Partially Works Without Edits :red_square: Not Working Without Edits
+> **Note**
+> Please post in Discussions if you can confirm a screen or sign.
 ## Modern Screens
 - :green_square: Modern Screen XS
 - :green_square: Modern Screen S
