@@ -5,9 +5,9 @@
 - [ADDED] CCS Values for PVP.
 ## v1.0 (12/14/2022)
 - First Release.
-# Atmoshperic Engine Information
+# Atmo Engine Information
 ## v1.0 (02/17/2023)
 - First Release.
-# Atmoshperic Engine L Information
+# Atmo Engine L Information
 ## v1.0 (12/23/2022) (RETIRED)
 - First Release.
