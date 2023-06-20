@@ -1,4 +1,6 @@
 # Honeycomb Information
+## v1.3 (06/20/2023)
+- [CHANGED] Hitpoint information for all honeycomb with game update v1.4.
 ## v1.2 (02/12/2023)
 - [CHANGED] Hitpoint information for all honeycomb coming in the v1.3 game update.
 ## v1.1 (12/26/2022)
