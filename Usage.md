@@ -8,3 +8,5 @@
 - Change it to rotate the screen 90deg (bottom on right)
 ## local b="right"
 - Set to left for bottom on left side or to right for bottom on right
+## local c='tier' 
+-- Sorting options are tier/type
